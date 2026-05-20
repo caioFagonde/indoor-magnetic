@@ -1,0 +1,56 @@
+==============================================================================
+
+MAINS — GITIGNORE CONFIGURATION
+
+Custom layout to keep codebase clean of temporary binary files.
+
+==============================================================================
+
+--- Android Build Directories ---
+
+.gradle/
+build/
+app/build/
+local.properties
+.navigation/
+captures/
+*.apk
+*.ap_
+*.dex
+*.class
+
+--- CMake / Native Compilation Outputs ---
+
+cmake-build-*/
+.cxx/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+install_manifest.txt
+/tests/build_host/
+
+--- Dynamic JNI Outputs / Native Static Libraries ---
+
+app/src/main/jniLibs/
+/libs/
+/obj/
+*.so
+*.a
+*.o
+*.out
+
+--- Target IDE Configurations (Keep CLI pure) ---
+
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
+
+--- Native Execution / Testing Artefacts ---
+
+tests/build_host/
+mains_validate
