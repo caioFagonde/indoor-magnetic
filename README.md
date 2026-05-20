@@ -24,7 +24,7 @@ Correction Step (Low-Frequency, ~15Hz): Anchors state variables by evaluating me
 According to Maxwell's magnetostatic equations, in an environment free of local charge currents, the spatial magnetic gradient matrix $\mathbf{J}_M \in \mathbb{R}^{3 \times 3}$ must be strictly symmetric and traceless:
 
 
-$$\nabla \cdot \mathbf{M} = 0 \implies \operatorname{tr}(\mathbf{J}_M) = 0$$
+$$\nabla \cdot \mathbf{M} = 0 \implies\ {tr}(\mathbf{J}_M) = 0$$
 
 $$\nabla \times \mathbf{M} = \mathbf{0} \implies \mathbf{J}_M = \mathbf{J}_M^T$$
 
